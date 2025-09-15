@@ -1,0 +1,37 @@
+Google Service 
+
+Speach to text
+_________________
+Api: Gemini
+Summary 
+Agent Assist 
+Sentiment 
+________________
+Voice Bot 
+
+Conversational Agent
+
+Latency
+
+Cache Example
+
+_______________
+
+Automate QA Process call
+
+
+RT-CC Diagram concept with Sound Version
+
+
+Mono เเยกเสียง Sale to Customer
+
+____________
+
+Google AgentSpace 
+NotebookLM
+Look Conversational Analytic 
+_____________________
+Framework
+ADK Agent[Python]
+
+
